@@ -1,6 +1,6 @@
 pkgname=python-mercurial
-pkgver=7.1
-pkgrel=1
+pkgver=7.1.1
+pkgrel=2
 pkgdesc="A scalable distributed SCM tool"
 arch=('x86_64')
 url="https://www.mercurial-scm.org"
@@ -17,7 +17,7 @@ makedepends=(
 backup=(etc/mercurial/hgrc)
 source=(https://www.mercurial-scm.org/release/${pkgname#*-}-${pkgver}.tar.gz
     mercurial.profile)
-sha256sums=(e8d920c83c38c475d8e973be60760a49dc35c3795d64bd6876e56adba622e5cb
+sha256sums=(47cf66ba89c175536faf844c9b4cd962eb432afb516c073e51f436bf3f0bc148
     87427151713e689cd87dc50d50c048e0e58285815e4eb61962b50583532cbde5)
 
 build() {
